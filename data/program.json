@@ -147,6 +147,7 @@
       "end": "14:00",
       "type": "music",
       "id": "faith-home",
+      "chapter": "承諾",
       "performer": "信心之家團契",
       "songs": [
         "約書亞樂團—伊甸園的誓言"
@@ -159,6 +160,7 @@
       "end": "14:10",
       "type": "music",
       "id": "reservoir-church",
+      "chapter": "愛",
       "performer": "石門水庫教會社青",
       "songs": [
         "Gather Worship & 讚美之泉—愛的彰顯"
@@ -171,6 +173,7 @@
       "end": "14:25",
       "type": "music",
       "id": "nancy",
+      "chapter": "我們",
       "performer": "NANCY",
       "songs": [
         "Kiss Me",
@@ -184,6 +187,7 @@
       "end": "14:35",
       "type": "music",
       "id": "hen-pang",
+      "chapter": "浪漫",
       "performer": "很胖團",
       "songs": [
         "美秀集團—戀人"
@@ -196,6 +200,7 @@
       "end": "14:45",
       "type": "music",
       "id": "calvin",
+      "chapter": "將故事寫成我們",
       "performer": "Calvin",
       "songs": [
         "林俊傑—將故事寫成我們"
