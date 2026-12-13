@@ -1,3 +1,5 @@
+import { setupSingles } from "./singles.js";
+
 const groups = {
   welcome: "迎賓與結婚禮拜",
   ceremony: "迎賓與結婚禮拜",
@@ -53,6 +55,7 @@ function renderSite(site) {
   showText("intro", site.intro);
   showText("thanks", site.thanks);
   appendImage(document.getElementById("cover-photo"), site.heroImage, site.heroImageAlt, true);
+  if (site.singlesEnabled === true) setupSingles();
 }
 
 function timeRange(item) {

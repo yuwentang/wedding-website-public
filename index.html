@@ -6,6 +6,7 @@
   <meta name="theme-color" content="#F7F2EA">
   <title>婚禮流程</title>
   <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/singles.css">
   <script type="module" src="./js/app.js"></script>
 </head>
 <body>
@@ -19,10 +20,35 @@
         <p id="venue" class="cover-venue" hidden></p>
         <p id="intro" class="cover-intro" hidden></p>
         <a class="cover-link" href="#program">查看婚禮流程 <span aria-hidden="true">↓</span></a>
+        <div id="singles-entry" hidden>
+          <a href="#singles" aria-haspopup="dialog"><span aria-hidden="true">♡</span> 單身名冊</a>
+          <small>您的月老上線中！</small>
+        </div>
         <p id="site-error" class="status" role="status" hidden></p>
       </div>
     </div>
   </header>
+
+  <dialog id="reader" aria-labelledby="reader-title">
+    <header>
+      <small>陳唐快報</small>
+      <h2 id="reader-title">單身名冊</h2>
+      <button id="reader-close" autofocus>關閉 ×</button>
+    </header>
+    <div class="sheet">
+      <p role="status"></p>
+      <button id="retry" hidden>重新載入</button>
+      <button id="zoom" aria-label="放大圖片" hidden></button>
+    </div>
+    <footer>
+      <nav aria-label="名冊翻頁">
+        <button id="previous">‹ 上一頁</button>
+        <span aria-live="polite"></span>
+        <button id="next">下一頁 ›</button>
+      </nav>
+      <small id="reader-hint">左右滑動翻頁 · 點圖放大</small>
+    </footer>
+  </dialog>
 
   <main id="program" aria-labelledby="program-heading" tabindex="-1">
     <div class="program-heading content-width">

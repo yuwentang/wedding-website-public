@@ -12,6 +12,9 @@ content:
     path: data/site.json
     format: json
     fields:
+      - name: singlesEnabled
+        label: 顯示單身名冊入口
+        type: boolean
       - name: couple
         label: 新人姓名
         type: string

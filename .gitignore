@@ -1,1 +1,3 @@
 /.tools/
+/images/singles/*
+!/images/singles/01.webp

@@ -44,6 +44,11 @@ const [site, program] = await Promise.all([load("site.json"), load("program.json
 if (isRecord(site)) {
   requireText(site, ["couple", "dateLabel", "venue", "title", "intro", "thanks"], "site");
   await checkImage(site.heroImage, site.heroImageAlt, "site.heroImage");
+  if (site.singlesEnabled === true) {
+    for (let page = 1; page <= 4; page++) {
+      await checkImage(`images/singles/0${page}.webp`, `單身名冊第${page}頁`, "site.singlesEnabled");
+    }
+  }
 } else {
   errors.push("site.json must contain an object.");
 }
