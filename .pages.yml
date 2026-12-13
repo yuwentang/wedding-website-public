@@ -12,9 +12,19 @@ content:
     path: data/site.json
     format: json
     fields:
-      - name: singlesEnabled
-        label: 顯示單身名冊入口
-        type: boolean
+      - name: singlesMode
+        label: 單身名冊公開模式
+        type: select
+        required: true
+        description: 取得本人同意並備齊四頁圖片後，才能選擇完整開放。隱藏入口不會刪除已公開的圖片。
+        options:
+          values:
+            - name: hidden
+              label: 隱藏
+            - name: preview
+              label: 封面預告
+            - name: full
+              label: 完整開放
       - name: couple
         label: 新人姓名
         type: string

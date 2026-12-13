@@ -55,7 +55,7 @@ function renderSite(site) {
   showText("intro", site.intro);
   showText("thanks", site.thanks);
   appendImage(document.getElementById("cover-photo"), site.heroImage, site.heroImageAlt, true);
-  if (site.singlesEnabled === true) setupSingles();
+  setupSingles(site.singlesMode);
 }
 
 function timeRange(item) {

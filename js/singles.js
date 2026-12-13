@@ -1,11 +1,14 @@
-const pages = [
+const allPages = [
   "號外！您的月老上線中",
   "單身名冊第二頁",
   "單身名冊第三頁",
   "單身名冊第四頁"
 ];
 
-export function setupSingles() {
+export function setupSingles(mode) {
+  if (mode !== "preview" && mode !== "full") return;
+  const preview = mode === "preview";
+  const pages = preview ? allPages.slice(0, 1) : allPages;
   const entry = document.querySelector("#singles-entry");
   const reader = document.querySelector("#reader");
   const sheet = reader.querySelector(".sheet");
@@ -14,6 +17,8 @@ export function setupSingles() {
   const status = reader.querySelector('[role="status"]');
   const previous = reader.querySelector("#previous");
   const next = reader.querySelector("#next");
+  reader.querySelector("nav").hidden = preview;
+  reader.querySelector("#reader-preview").hidden = !preview;
   const cache = new Map();
   let current = 0;
   let start;
@@ -33,7 +38,8 @@ export function setupSingles() {
     sheet.classList.toggle("large", large);
     zoom.setAttribute("aria-label", large ? "縮小圖片" : "放大圖片");
     reader.querySelector("#reader-hint").textContent = large
-      ? "拖曳閱讀 · 點圖縮小" : "左右滑動翻頁 · 點圖放大";
+      ? "拖曳閱讀 · 點圖縮小"
+      : preview ? "點圖放大" : "左右滑動翻頁 · 點圖放大";
   }
 
   async function show(index) {
@@ -74,7 +80,7 @@ export function setupSingles() {
     }
   };
   zoom.ontouchstart = event => {
-    start = event.touches.length === 1 && !sheet.classList.contains("large")
+    start = !preview && event.touches.length === 1 && !sheet.classList.contains("large")
       && (window.visualViewport?.scale ?? 1) === 1 ? event.touches[0] : null;
   };
   zoom.ontouchend = event => {
@@ -91,7 +97,7 @@ export function setupSingles() {
   next.onclick = () => show((current + 1) % pages.length);
   retry.onclick = () => show(current);
   reader.onkeydown = event => {
-    if (sheet.classList.contains("large")) return;
+    if (preview || sheet.classList.contains("large")) return;
     if (event.key === "ArrowLeft") show(current - 1);
     if (event.key === "ArrowRight") show(current + 1);
   };

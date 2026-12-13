@@ -44,10 +44,12 @@ const [site, program] = await Promise.all([load("site.json"), load("program.json
 if (isRecord(site)) {
   requireText(site, ["couple", "dateLabel", "venue", "title", "intro", "thanks"], "site");
   await checkImage(site.heroImage, site.heroImageAlt, "site.heroImage");
-  if (site.singlesEnabled === true) {
-    for (let page = 1; page <= 4; page++) {
-      await checkImage(`images/singles/0${page}.webp`, `單身名冊第${page}頁`, "site.singlesEnabled");
-    }
+  if (!["hidden", "preview", "full"].includes(site.singlesMode)) {
+    errors.push("site.singlesMode must be hidden, preview or full.");
+  }
+  const pageCount = site.singlesMode === "full" ? 4 : site.singlesMode === "preview" ? 1 : 0;
+  for (let page = 1; page <= pageCount; page++) {
+    await checkImage(`images/singles/0${page}.webp`, `單身名冊第${page}頁`, "site.singlesMode");
   }
 } else {
   errors.push("site.json must contain an object.");
