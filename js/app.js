@@ -1,4 +1,4 @@
-import { setupSingles } from "./singles.js";
+import { setupSingles } from "./singles.js?v=cover2";
 
 const groups = {
   welcome: "迎賓與結婚禮拜",
@@ -48,7 +48,6 @@ function renderSite(site) {
   } else {
     couple.textContent = site.couple;
   }
-  document.title = site.couple + "｜婚禮流程";
   showText("date", site.dateLabel);
   showText("venue", site.venue);
   showText("subtitle", site.title);
@@ -170,7 +169,7 @@ function renderProgram(program) {
 
 async function load(path, render, statusId, message) {
   try {
-    const response = await fetch(path);
+    const response = await fetch(path, { cache: "no-cache" });
     if (!response.ok) throw new Error("HTTP " + response.status);
     render(await response.json());
   } catch (error) {

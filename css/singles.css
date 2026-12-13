@@ -1,14 +1,11 @@
-#singles-entry {
-  margin-top: 0.8rem;
-}
-
 #singles-entry a {
-  display: inline-flex;
+  display: flex;
+  height: 100%;
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
   min-height: 2.75rem;
-  min-width: 10rem;
+  min-width: clamp(7rem, 36vw, 10rem);
   border: 1px solid var(--text);
   text-decoration: none;
 }
@@ -24,15 +21,10 @@
   font-size: 1.35rem;
 }
 
-#singles-entry small,
 #reader small {
   display: block;
   color: #805940;
   letter-spacing: 0.08em;
-}
-
-#singles-entry small {
-  margin-top: 0.35rem;
 }
 
 html:has(#reader[open]) {
