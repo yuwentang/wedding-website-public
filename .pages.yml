@@ -125,11 +125,11 @@ content:
           - name: chapter
             label: 音樂章名
             type: string
-            description: 音樂演出必填。章次依流程順序產生。
+            description: 結婚禮拜選填，不編章號。音樂演出必填，依演出順序編號。
           - name: performer
             label: 表演者
             type: string
-            description: 音樂演出必填。可填一位或多位表演者姓名。
+            description: 結婚禮拜有音樂內容時，留空會沿用「帶領者或參與者」。音樂演出必填。
           - name: performerBio
             label: 表演者介紹
             type: text
@@ -141,7 +141,7 @@ content:
               collapsible:
                 collapsed: true
                 summary: "{title}"
-            description: 音樂演出至少填一首，每首歌各佔一項。
+            description: 結婚禮拜選填。音樂演出至少填一首，每首歌各佔一項。
             fields:
               - name: title
                 label: 歌曲名稱
@@ -154,7 +154,7 @@ content:
           - name: story
             label: 音樂故事
             type: text
-            description: 音樂演出必填。簡述曲目與婚禮的關聯。
+            description: 結婚禮拜選填，音樂演出必填。簡述曲目與婚禮的關聯。
           - name: image
             label: 音樂故事照片
             type: image

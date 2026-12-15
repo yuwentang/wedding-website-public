@@ -81,17 +81,22 @@ if (Array.isArray(program?.items) && program.items.length) {
       errors.push(`${label}.end must be HH:mm and at or after start.`);
     }
 
-    for (const field of ["meaning", "people", "description", "performerBio"]) {
+    for (const field of ["meaning", "people", "description", "performerBio", "performer", "chapter", "story"]) {
       if (item[field] != null && typeof item[field] !== "string") {
         errors.push(`${label}.${field} must be text when supplied.`);
       }
     }
     if (item.type === "music") {
       requireText(item, ["chapter", "performer", "story"], label);
-      if (!Array.isArray(item.songs) || !item.songs.length) {
+    }
+    if (item.type === "music" || item.type === "ceremony") {
+      const songs = item.songs ?? [];
+      if (!Array.isArray(songs)) {
+        errors.push(`${label}.songs must be a list.`);
+      } else if (item.type === "music" && !songs.length) {
         errors.push(`${label}.songs requires at least one song.`);
       } else {
-        item.songs.forEach((song, i) => {
+        songs.forEach((song, i) => {
           const key = `${label}.songs[${i}]`;
           if (!isRecord(song) || !isText(song.title)) errors.push(`${key}.title is required.`);
           if (song?.lyrics != null && typeof song.lyrics !== "string") {

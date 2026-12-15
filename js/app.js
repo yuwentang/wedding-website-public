@@ -64,14 +64,24 @@ function timeRange(item) {
   return time;
 }
 
-function musicStory(item, chapter) {
+function musicStory(item, chapter, performer) {
   const story = element("section", "story");
-  const heading = element("h4");
-  const chapterLabel = new Intl.NumberFormat("zh-Hant", { numberingSystem: "hanidec" }).format(chapter);
-  heading.append(element("span", "story-number", "第" + chapterLabel + "章"), item.chapter);
+  if (item.chapter?.trim()) {
+    const heading = element("h4");
+    if (item.type === "music") {
+      const chapterLabel = new Intl.NumberFormat("zh-Hant", { numberingSystem: "hanidec" }).format(chapter);
+      heading.append(element("span", "story-number", "第" + chapterLabel + "章"));
+    }
+    heading.append(item.chapter);
+    story.append(heading);
+  }
+  if (performer) story.append(element("p", "story-performer", performer));
+  if (item.performerBio?.trim()) {
+    story.append(element("p", "story-bio", item.performerBio));
+  }
 
   const songs = element("ul", "story-songs");
-  for (const song of item.songs) {
+  for (const song of item.songs ?? []) {
     const title = typeof song === "string" ? song : song.title;
     const row = element("li", "", title);
     if (song.lyrics?.trim()) {
@@ -89,23 +99,26 @@ function musicStory(item, chapter) {
     }
     songs.append(row);
   }
-  story.append(heading, element("p", "story-performer", item.performer));
-  if (item.performerBio?.trim()) {
-    story.append(element("p", "story-bio", item.performerBio));
-  }
-  story.append(songs, element("p", "", item.story));
+  if (songs.childElementCount) story.append(songs);
+  if (item.story?.trim()) story.append(element("p", "", item.story));
   appendImage(story, item.image, item.imageAlt);
   return story;
 }
 
 function eventDetails(item, chapter) {
   const detail = element("div", "event-detail");
+  const ceremonyMusic = item.type === "ceremony" && (
+    item.songs?.length || [item.chapter, item.performer, item.performerBio, item.story, item.image]
+      .some(value => value?.trim())
+  );
+  const performer = item.performer?.trim() || (ceremonyMusic ? item.people?.trim() : "");
   for (const field of ["meaning", "people", "description"]) {
+    if (field === "people" && ceremonyMusic && performer === item.people?.trim()) continue;
     if (item[field]?.trim()) {
       detail.append(element("p", field === "people" ? "event-people" : "", item[field]));
     }
   }
-  if (item.type === "music") detail.append(musicStory(item, chapter));
+  if (item.type === "music" || ceremonyMusic) detail.append(musicStory(item, chapter, performer));
   return detail;
 }
 
