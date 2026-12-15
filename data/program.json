@@ -21,7 +21,6 @@
       "type": "ceremony",
       "id": "flower-children",
       "meaning": "由可愛的花童開啟婚禮序幕，帶來活力！",
-      "chapter": "Frank Sinatra—Fly me to the moon",
       "performerBio": "花童小虎(4歲)—艾克爾同事 Barry 的人精小孩，會說話、會賣萌，今天他是最優秀的小哥哥呢！\n花童承承(1歲)—新娘大學學弟妹久景、靖雅的小孩，今天是他的處女秀，給他熱烈的掌聲吧~"
     },
     {
@@ -31,7 +30,6 @@
       "type": "ceremony",
       "id": "wedding-party",
       "meaning": "伴郎與伴娘在不同人生階段陪伴新人，一同迎接即將開始的立約。",
-      "chapter": "Johann Pachelbel—Cannon in D",
       "performerBio": "有謙與曉恩—新郎無話不談的好(酒)友以及新娘從小一起玩到大的知己\n永樂與傳惠—新郎教會中陪伴的弟弟以及新娘大學情同姊妹的學姊"
     },
     {
@@ -41,7 +39,6 @@
       "type": "ceremony",
       "id": "groom-entry",
       "meaning": "新郎進場，準備在親友面前立約。",
-      "chapter": "Louis Armstrong—What a wonderful world",
       "performerBio": "新郎—陳加樂"
     },
     {
@@ -51,7 +48,6 @@
       "type": "ceremony",
       "id": "bride-entry",
       "meaning": "爸爸與新娘一同進場，並將新娘交給新郎加樂，接下來由新人共同面對婚禮誓約。",
-      "chapter": "JVKE—Golden Hour",
       "performerBio": "新娘爸爸—唐子也\n新娘—唐于文"
     },
     {
@@ -63,7 +59,7 @@
       "meaning": "透過詩歌敬拜上帝，願此時此刻在這個會場中充滿讚美與感謝。",
       "people": "販傻人樂團",
       "chapter": "讓讚美飛揚",
-      "performerBio": "販傻人，新娘與信心之家一群志同道合、喜愛音樂的朋友共同組成。隨著年紀增長，聚會越來越少，但每次見面總像當初一樣，沒有改變。",
+      "performerBio": "販傻人，新娘與信心之家一群志同道合、喜愛音樂的朋友共同組成。",
       "songs": [
         {
           "title": "讚美之泉—讓讚美飛揚",
@@ -89,8 +85,7 @@
       "type": "ceremony",
       "id": "marriage-covenant",
       "meaning": "基督教婚禮儀式，包含神前立約、交換信物、宣告、揭紗與祝福禱告。新人在上帝與親友面前立約，交換信物，並接受婚姻宣告與祝福禱告。",
-      "people": "石門水庫教會—魏欽基傳道",
-      "chapter": "Elvis Presley—Can't help falling in love"
+      "people": "石門水庫教會—魏欽基傳道"
     },
     {
       "title": "婚姻勉勵",
