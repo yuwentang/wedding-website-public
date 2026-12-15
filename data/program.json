@@ -21,8 +21,8 @@
       "type": "ceremony",
       "id": "flower-children",
       "meaning": "由可愛的花童開啟婚禮序幕，帶來活力！",
-      "people": "花童小虎(4歲)—艾克爾同事 Barry 的人精小孩，會說話、會賣萌，今天他是最優秀的小哥哥呢！\n花童承承(1歲)—新娘大學學弟妹久景、靖雅的小孩，今天是他的處女秀，給他熱烈的掌聲吧~",
-      "chapter": "Frank Sinatra—Fly me to the moon"
+      "chapter": "Frank Sinatra—Fly me to the moon",
+      "performerBio": "花童小虎(4歲)—艾克爾同事 Barry 的人精小孩，會說話、會賣萌，今天他是最優秀的小哥哥呢！\n花童承承(1歲)—新娘大學學弟妹久景、靖雅的小孩，今天是他的處女秀，給他熱烈的掌聲吧~"
     },
     {
       "title": "伴郎伴娘進場",
@@ -31,8 +31,8 @@
       "type": "ceremony",
       "id": "wedding-party",
       "meaning": "伴郎與伴娘在不同人生階段陪伴新人，一同迎接即將開始的立約。",
-      "people": "有謙與曉恩—新郎無話不談的好(酒)友以及新娘從小一起玩到大的知己\n永樂與傳惠—新郎教會中陪伴的弟弟以及新娘大學情同姊妹的學姊",
-      "chapter": "Johann Pachelbel—Cannon in D"
+      "chapter": "Johann Pachelbel—Cannon in D",
+      "performerBio": "有謙與曉恩—新郎無話不談的好(酒)友以及新娘從小一起玩到大的知己\n永樂與傳惠—新郎教會中陪伴的弟弟以及新娘大學情同姊妹的學姊"
     },
     {
       "title": "新郎進場",
@@ -51,8 +51,8 @@
       "type": "ceremony",
       "id": "bride-entry",
       "meaning": "爸爸與新娘一同進場，並將新娘交給新郎加樂，接下來由新人共同面對婚禮誓約。",
-      "people": "新娘爸爸—唐子也\n新娘—唐于文",
-      "chapter": "JVKE—Golden Hour"
+      "chapter": "JVKE—Golden Hour",
+      "performerBio": "新娘爸爸—唐子也\n新娘—唐于文"
     },
     {
       "title": "詩歌敬拜",
