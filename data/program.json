@@ -39,7 +39,7 @@
       "type": "ceremony",
       "id": "groom-entry",
       "meaning": "新郎進場，準備在親友面前立約。",
-      "performerBio": "新郎—陳加樂"
+      "people": "新郎—陳加樂"
     },
     {
       "title": "新娘進場",
@@ -48,7 +48,7 @@
       "type": "ceremony",
       "id": "bride-entry",
       "meaning": "爸爸與新娘一同進場，並將新娘交給新郎加樂，接下來由新人共同面對婚禮誓約。",
-      "performerBio": "新娘爸爸—唐子也\n新娘—唐于文"
+      "people": "新娘爸爸—唐子也\n新娘—唐于文"
     },
     {
       "title": "詩歌敬拜",
@@ -85,7 +85,8 @@
       "type": "ceremony",
       "id": "marriage-covenant",
       "meaning": "基督教婚禮儀式，包含神前立約、交換信物、宣告、揭紗與祝福禱告。新人在上帝與親友面前立約，交換信物，並接受婚姻宣告與祝福禱告。",
-      "people": "石門水庫教會—魏欽基傳道"
+      "people": "石門水庫教會—魏欽基傳道",
+      "performerBio": "魏傳道是石門水庫教會的牧者，未來在牧者的遮蓋下會一同建立主內的家庭。"
     },
     {
       "title": "婚姻勉勵",
@@ -113,7 +114,8 @@
       "type": "ceremony",
       "id": "prayer-and-grace",
       "meaning": "為新人與賓客祝禱，並為即將享用的宴席感謝上帝。",
-      "performerBio": "板橋靈糧堂—宋建宏牧師"
+      "people": "板橋靈糧堂—宋建宏牧師",
+      "performerBio": "宋牧師是加樂在板橋靈糧堂的牧師，給予許多真理上的陪伴與教導。"
     },
     {
       "title": "上菜啦！",
