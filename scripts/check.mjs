@@ -88,8 +88,16 @@ if (Array.isArray(program?.items) && program.items.length) {
     }
     if (item.type === "music") {
       requireText(item, ["chapter", "performer", "story"], label);
-      if (!Array.isArray(item.songs) || !item.songs.length || !item.songs.every(isText)) {
-        errors.push(`${label}.songs must be a nonempty list of song titles.`);
+      if (!Array.isArray(item.songs) || !item.songs.length) {
+        errors.push(`${label}.songs requires at least one song.`);
+      } else {
+        item.songs.forEach((song, i) => {
+          const key = `${label}.songs[${i}]`;
+          if (!isRecord(song) || !isText(song.title)) errors.push(`${key}.title is required.`);
+          if (song?.lyrics != null && typeof song.lyrics !== "string") {
+            errors.push(`${key}.lyrics must be text.`);
+          }
+        });
       }
       await checkImage(item.image, item.imageAlt, `${label}.image`);
     }

@@ -72,7 +72,22 @@ function musicStory(item, chapter) {
 
   const songs = element("ul", "story-songs");
   for (const song of item.songs) {
-    songs.append(element("li", "", song));
+    const title = typeof song === "string" ? song : song.title;
+    const row = element("li", "", title);
+    if (song.lyrics?.trim()) {
+      const details = element("details", "lyrics");
+      const summary = element("summary");
+      const label = element("span", "", "查看完整歌詞");
+      summary.append(label, element("span", "event-arrow"));
+      details.ontoggle = () => {
+        label.textContent = details.open ? "收合歌詞" : "查看完整歌詞";
+        summary.setAttribute("aria-label", label.textContent + "・" + title);
+      };
+      summary.setAttribute("aria-label", label.textContent + "・" + title);
+      details.append(summary, element("p", "", song.lyrics.trim()));
+      row.append(details);
+    }
+    songs.append(row);
   }
   story.append(heading, element("p", "story-performer", item.performer));
   if (item.performerBio?.trim()) {

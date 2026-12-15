@@ -262,7 +262,7 @@ summary.event-row:hover .event-title {
   transform: rotate(45deg);
 }
 
-details[open] .event-arrow {
+details[open] > summary > .event-arrow {
   margin-top: 0.25rem;
   transform: rotate(225deg);
 }
@@ -316,6 +316,35 @@ details[open] .event-arrow {
 
 .story-bio + .story-songs {
   margin-top: 0.65rem;
+}
+
+.lyrics {
+  margin: 0.35rem 0 0.8rem;
+  background: var(--paper);
+  color: var(--text);
+}
+
+.lyrics summary {
+  display: grid;
+  grid-template-columns: 1fr 1rem;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.55rem 0.9rem;
+  list-style: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.lyrics summary::-webkit-details-marker {
+  display: none;
+}
+
+.lyrics p {
+  margin: 0 0.9rem;
+  border-top: 1px solid var(--rule);
+  padding: 1rem 0;
+  line-height: 1.9;
+  white-space: pre-wrap;
 }
 
 .story img {

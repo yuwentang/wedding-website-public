@@ -136,9 +136,21 @@ content:
             description: 選填，顯示在音樂故事卡的表演者姓名下方。
           - name: songs
             label: 曲目
-            type: string
-            list: true
-            description: 音樂演出至少填一首。每首歌各佔一項。
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{title}"
+            description: 音樂演出至少填一首，每首歌各佔一項。
+            fields:
+              - name: title
+                label: 歌曲名稱
+                type: string
+                required: true
+              - name: lyrics
+                label: 完整歌詞
+                type: text
+                description: 選填。直接換行，段落之間留一空行。留空只顯示歌名。
           - name: story
             label: 音樂故事
             type: text
