@@ -41,7 +41,8 @@
       "type": "ceremony",
       "id": "groom-entry",
       "meaning": "新郎進場，準備在親友面前立約。",
-      "people": "新郎—陳加樂"
+      "people": "新郎—陳加樂",
+      "chapter": "Louis Armstrong—What a wonderful world"
     },
     {
       "title": "新娘進場",
@@ -108,7 +109,7 @@
       "type": "ceremony",
       "id": "family-thanks",
       "meaning": "永生花代表永恆的愛，感謝父母過去的養育與陪伴，接下來帶著這份愛組成屬於我們的家庭。",
-      "chapter": "Louis Armstrong—What a wonderful world"
+      "performerBio": "新郎爸爸—陳伯民\n新郎媽媽—劉素敏\n新娘爸爸—唐子也\n新娘媽媽—王美玲"
     },
     {
       "title": "祝禱與謝飯",
@@ -117,7 +118,7 @@
       "type": "ceremony",
       "id": "prayer-and-grace",
       "meaning": "為新人與賓客祝禱，並為即將享用的宴席感謝上帝。",
-      "people": "板橋靈糧堂—宋建宏牧師"
+      "performer": "板橋靈糧堂—宋建宏牧師"
     },
     {
       "title": "上菜啦！",
