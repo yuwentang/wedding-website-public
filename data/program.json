@@ -41,8 +41,8 @@
       "type": "ceremony",
       "id": "groom-entry",
       "meaning": "新郎進場，準備在親友面前立約。",
-      "people": "新郎—陳加樂",
-      "chapter": "Louis Armstrong—What a wonderful world"
+      "chapter": "Louis Armstrong—What a wonderful world",
+      "performerBio": "新郎—陳加樂"
     },
     {
       "title": "新娘進場",
@@ -118,7 +118,7 @@
       "type": "ceremony",
       "id": "prayer-and-grace",
       "meaning": "為新人與賓客祝禱，並為即將享用的宴席感謝上帝。",
-      "performer": "板橋靈糧堂—宋建宏牧師"
+      "performerBio": "板橋靈糧堂—宋建宏牧師"
     },
     {
       "title": "上菜啦！",
