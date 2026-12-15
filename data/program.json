@@ -63,7 +63,13 @@
       "people": "販傻人樂團",
       "chapter": "讓讚美飛揚",
       "performerBio": "販傻人，新娘與信心之家一群志同道合、喜愛音樂的朋友共同組成。隨著年紀增長，聚會越來越少，但每次見面總像當初一樣，沒有改變。",
-      "story": "會唱的朋友們可以跟我們一起唱，不會唱的朋友們可以感受一下這首歌帶來的感覺，讓讚美飛揚吧！\n\n「在這美麗的時刻，我們相聚在一起，\n神的愛擁抱著我們，神的靈充滿這地。\n當稱謝進入祂的門，當讚美進入祂的院，\n擊鼓跳舞揚聲歡呼，凡有氣息都要讚美祂。\n\n讓讚美從四處響起，讓音符在空中飛舞，\n讓我們的心向神敞開。\n讓讚美從四處響起，讓音符在空中飛舞，\n讓我們的心向神敞開。」"
+      "songs": [
+        {
+          "title": "讚美之泉—讓讚美飛揚",
+          "lyrics": "在這美麗的時刻，我們相聚在一起，\n神的愛擁抱著我們，神的靈充滿這地。\n當稱謝進入祂的門，當讚美進入祂的院，\n擊鼓跳舞揚聲歡呼，凡有氣息都要讚美祂。\n\n讓讚美從四處響起，讓音符在空中飛舞，\n讓我們的心向神敞開。\n讓讚美從四處響起，讓音符在空中飛舞，\n讓我們的心向神敞開。"
+        }
+      ],
+      "story": "會唱的朋友們可以跟我們一起唱，不會唱的朋友們可以感受一下這首歌帶來的感覺，讓讚美飛揚吧！\n\n"
     },
     {
       "title": "讀經祝福",
@@ -132,13 +138,15 @@
       "performerBio": "對，就是我們。",
       "songs": [
         {
-          "title": "芒果醬—我喜歡你"
+          "title": "芒果醬—我喜歡你",
+          "lyrics": "喔愛，啥物是愛?\n你看我的眼神那呢遮爾可愛，\n若是講你的心親像大海，\n我也會甘願 為了你暈船？\nWhoo-whoa 愛，啥物是愛?\n你看我的眼神甘嘸一絲絲愛?\n真想欲在這個花花世界，\n帶你去一個, 溫暖的所在。\n\nOh, now I just want hold you tight, oh baby don′t cry\nI miss you in this rainy night\nI'll show you the best in my mind, let′s dance in the night\nI will sing a song for you, the love in my eyes\n\nWhoo-whoa 愛，有你的將來，\n我對你的感情我講不出來，\n在這個風風雨雨的世界，\n你敢會嫌棄，我騎摩托車?\n\nWhoo-whoa 愛，有我的未來\n我對你的感情我要講出來，\n在這個風風雨雨的世界，\n我永遠在這，等你瞭解\n\nWhoa 愛 whoa 愛\nWhoa 愛 whoa 愛 whoa 愛\n\n喔愛，啥物是愛?\n你看我的眼神有一絲悲哀，\n真想欲在這個混亂世界，\n做你的心中，安身的所在，\n\nOh, now I just want hold you tight, oh baby don't cry\nI miss you in this rainy night\nI'll show you the best in my mind, let′s dance in the night\nI′ll write a poem for you, the love in my eyes\n\nWhoo-whoa 愛，有你的將來，\n我對你的感情我講不出來，\n在這個風風雨雨的世界，\n你敢會嫌棄，我騎摩托車?\nWhoo-whoa 愛，有我的未來，\n我對你的感情我要講出來，\n在這個吵吵鬧鬧的時代，\n請你站在這，在這聽我說，\n\n我喜歡你。 "
         },
         {
-          "title": "KUA敬拜團—無止盡的愛"
+          "title": "KUA敬拜團—無止盡的愛",
+          "lyrics": "祢的愛我不能明白，十架愛竟為我而來。\n我雖然卑微甚敗壞，祢仍然尋我到天涯。\n祢堅定的慈愛，永遠與我同在。\n\n祢愛就像大海，將我生命充滿，海浪一般排山倒海為我而來。\n祢一直在等待，我回應祢的愛，我一生有祢，無止盡的愛。\n\n主祢說要彼此相愛, 因為愛是從神而來。\n再沒有任何能取代，祢的愛是如此澎湃。\n祢堅定的慈愛，永遠與我同在。\n\n祢愛就像大海，將我生命充滿，海浪一般排山倒海為我而來。\n祢一直在等待，我回應祢的愛，我一生有祢，無止盡的愛。\n\n祢愛就像大海，將我生命充滿，海浪一般排山倒海為我而來。\n祢一直在等待，我回應祢的愛我一生，有祢同在，無止盡、無止盡的慈愛。\n\n無止盡的慈愛。\n\n"
         }
       ],
-      "story": "「我喜歡你」是純粹的情感，「無止盡的愛」是神的承諾跟應許，我們決定用一生延續這份愛，這兩首歌送給大家 :D\n\n「喔愛，什麼是愛？」\n「祢一直在等待我回應祢的愛，我一生有祢無止盡的愛。」\n"
+      "story": "「我喜歡你」是純粹的情感，「無止盡的愛」是神的承諾跟應許，我們決定用一生延續這份愛，這兩首歌送給大家 :D\n"
     },
     {
       "title": "香檳塔祝福",
@@ -159,10 +167,11 @@
       "performerBio": "中央大學這個團契真的不得了，雖然現在都是大叔跟姊姊了，但每位都是俊男美女！",
       "songs": [
         {
-          "title": "約書亞樂團—伊甸園的誓言"
+          "title": "約書亞樂團—伊甸園的誓言",
+          "lyrics": "看著最閃耀的那顆星，永恆光芒代表，我們一生約定。\n不必尋找最美麗的劇情，渴望的幸福早已經來臨。\n\n愛的真諦存在千古不變，引導我們通過這條道路的試煉，\n伊甸園裡有了你而完全，在這個時刻，美麗地實現。\n\nI will love you forever more，我珍惜每一天有你在我身邊，\n用我全心陪伴著你直到永遠，穿越時空不會改變的誓言。"
         }
       ],
-      "story": "愛是在祝福中，一起許下長久的約定。\n\n「I will love you forever more，我珍惜每一天有你在我身邊，\n用我全心陪伴著你直到永遠，穿越時空不會改變的誓言。」"
+      "story": "愛是在祝福中，一起許下長久的約定。\n"
     },
     {
       "title": "第三章—愛",
@@ -175,10 +184,11 @@
       "performerBio": "水庫教會中有一群臥虎藏龍的菁英們，他們各個身懷絕技，其中不乏許多單身且優秀的弟兄姊妹！",
       "songs": [
         {
-          "title": "Gather Worship & 讚美之泉—愛的彰顯"
+          "title": "Gather Worship & 讚美之泉—愛的彰顯",
+          "lyrics": "在釘十字架前，在你捨命之前，你來到這世上，顯明你的心。\n與罪人同坐席，醫治傷心的人，使瞎眼得看見，顯明你的愛。\n\n當我看見你，我看見憐憫。當我認識你，深知被愛。\n你滿有恩慈，你名為公義，耶穌，你是天父愛的彰顯。\n\n為罪付出代價，為救贖釘十架。你來拯救世界，不是來定罪。\n慈愛憐憫流出，從此我屬於你，永遠不再隔離，稱我為朋友。\n\n看見你救贖恩典，我要讚美耶穌，讚美耶穌。\n雖然不完全明白，我要讚美耶穌，讚美耶穌，\n\n看見你救贖恩典，我要讚美耶穌，讚美耶穌。\n雖然不完全明白，我要讚美耶穌，讚美耶穌，喔。\n\n你呼喚我回家，我降服你座前，你恩典的大能，完全覆蓋我，\n你就在我眼前，基督愛的榮面，超過我心所求。我深愛的主。"
         }
       ],
-      "story": "願我們的婚姻可以彰顯神的愛，耶穌就是我們愛的根基。\n\n「當我看見祢，我看見憐憫，\n當我認識祢，深知被愛。\n祢滿有恩慈，祢名為公義，\n耶穌，祢是天父愛的彰顯。」"
+      "story": "願我們的婚姻可以彰顯神的愛，耶穌就是我們愛的根基。"
     },
     {
       "title": "第四章—我們",
@@ -191,13 +201,15 @@
       "performerBio": "新娘的大學學妹，熱愛音樂以及創作，在音樂路上自己努力至今，快去追蹤他的 Spotify，裡面有好多好聽的自創曲等著你！",
       "songs": [
         {
-          "title": "Sixpence None the Richer—Kiss Me"
+          "title": "Sixpence None the Richer—Kiss Me",
+          "lyrics": "Kiss me, out of the bearded barley\nNightly, beside the green, green grass\nSwing, swing, swing the spinning step\nYou wear those shoes and I will wear that dress\n\nOh, kiss me beneath the milky twilight\nLead me out on the moonlit floor\nLift your open hand\nStrike up the band and make the fireflies dance\nSilver moon's sparkling, so kiss me\n\nKiss me down by the broken tree house\nSwing me upon its hanging tire\nBring, bring, bring your flowered hat\nWe'll take the trail marked on your father's map\n\nOh, kiss me beneath the milky twilight\nLead me out on the moonlit floor\nLift your open hand\nStrike up the band and make the fireflies dance\nSilver moon's sparkling, so kiss me\n\nkiss me beneath the milky twilight\nLead me out on the moonlit floor\nLift your open hand\nStrike up the band and make the fireflies dance\nSilver moon's sparkling, so kiss me\n\nSo kiss me"
         },
         {
-          "title": "NANCY—Merry Christmas with You"
+          "title": "NANCY—Merry Christmas with You",
+          "lyrics": "I’ll go somewhere they will never find\nBroken hearted with a faking smile\nThis silver street with a glass of wine\nSometimes it’s just hard to tell my mind\n\nEverything is nothing when you not here with me\nThere’s one thing that I want if Santa asked me\nYou realize there’s something that can’t be bought\n\nI just want my family back\nMerry Christmas with you\n\nGone to the places that’s “been there done that”\nWish I could be as happy as they do\nHope we’re coming through one long dark tunnel\nOne day we’ll see the light again\n\nI wish to find a roof top for you and me\nIn better days or bad nights feel safe and free\nYou realize there’s something that can’t be bought\n\nA Merry Christmas with you\n\nDidn’t know that I would be able to\nEndure the pain without your company\nBut I’ll get it through\nI’ll make it through"
         }
       ],
-      "story": "未來的每個聖誕節有你、有我，最重要的每個日子都有你的陪伴！\n\n\"Oh, kiss me beneath the milky twilight\nLead me out on the moonlit floor\"\n\n\"Everything is nothing when you're not here with me\nThere’s one thing that I want if Santa asked me\nYou realize there’s something that can’t be bought\""
+      "story": "未來的每個聖誕節有你、有我，最重要的每個日子都有你的陪伴！"
     },
     {
       "title": "第五章—浪漫",
@@ -210,10 +222,11 @@
       "performerBio": "由前艾克爾聽團仔同事、現任知名科技業工程師具有絕對音準的 Sam 領軍組成，這個團組的很突然，我們說好練不成就放伴唱帶。",
       "songs": [
         {
-          "title": "美秀集團—戀人"
+          "title": "美秀集團—戀人",
+          "lyrics": "就跳支舞吧，我的戀人！\n你屬於今晚，我的戀人，\n別說出口，就把它哼成歌。\n\n在你散漫的推敲間，星辰蝴蝶生住滅。\n剎若曇現的浪漫，沒能明說的迷戀。\n忘記喧譁的語言，失落依舊在唇齒之間，\n鑿破了船，與你奢侈地沉沒。\n\n就跳支舞吧，我的戀人！\n你屬於今晚，我的戀人，\n就放聲歌唱，即使破曉以後的離別是必然。\n別失去從容，我的戀人，\n別搪塞溫柔，我的戀人，\n別說出口，就把它哼成歌。\n\n別說穿寂寞，我的戀人，\n別說破了我，我的戀人，\n別說死自由，用一瞬的沉默去敲午夜的鐘。\n\n別失去從容，我的戀人，\n別搪塞溫柔，我的戀人，\n別說出口，說了也是倘若。\n別說出口，就把它哼成歌。"
         }
       ],
-      "story": "一起享受屬於我們的快樂時光，快從座位上起來，陪我們一起在台前扭動身體、跳舞吧！\n\n「就跳支舞吧我的戀人，你屬於今晚我的戀人，\n別說出口，就把它哼成歌！」"
+      "story": "一起享受屬於我們的快樂時光，快從座位上起來，陪我們一起在台前扭動身體、跳舞吧！"
     },
     {
       "title": "終曲—有幸",
@@ -226,10 +239,11 @@
       "performerBio": "Calvin—新娘轉職路上遇到的貴人，也是工作、專業、待人處事上最重要的導師。\nBarry—部門草創時期一起打拚的同事，也是重要的朋友\n\n",
       "songs": [
         {
-          "title": "趙硯卿—有幸"
+          "title": "趙硯卿—有幸",
+          "lyrics": "初次見你靦腆的露出微笑，卻已讓我收到戀愛的訊號，\n紛亂世界怦然心動的美好。\n喜歡輕輕吻你在我的懷抱，安靜感受你那柔軟的髮梢，\n小小肩膀也有大大的依靠。\n\n把複雜的生活過簡單，因為有你相伴，\n我多想就這樣牽著你的手到永遠。\n\n有幸與你相愛，餘生為你而來。\n有幸命運安排，要和你一起看花海；\n有幸這份對白，長路漫漫不曾更改，\n只要你在，我三生都期待。\n\n把複雜的生活過簡單，因為有你相伴，\n我多想就這樣牽著你的手到永遠。\n\n有幸與你相愛，餘生為你而來。\n有幸命運安排，要和你一起看花海；\n有幸這份對白，長路漫漫不曾更改，\n只要你在，我三生都期待。\n\n只要你在，我三生都期待。"
         }
       ],
-      "story": "新郎加樂在還沒成為新娘男朋友前，可是由二位鑑定過的。直到現在，加樂已經從當時一個下巴變成了三個下巴。\n\n今天的婚禮會在他們溫暖的歌聲中收尾，我們有幸可以遇見彼此、遇見你。謝謝大家 :D\n\n「有幸與你相愛，餘生為你而來；\n有幸命運安排，要和你一起看花海。\n有幸這份對白，長路漫漫不曾更改；\n只要你在，我三生都期待。」"
+      "story": "新郎加樂在還沒成為男朋友前，可是由二位鑑定過的。直到現在，加樂已經從一個下巴變成了三個下巴。\n\n今天的婚禮會在他們溫暖的歌聲中收尾，我們有幸可以遇見彼此、遇見你。謝謝大家 :D\n"
     },
     {
       "title": "合照時間",
